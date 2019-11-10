@@ -1,0 +1,4 @@
+# Seja bem vindo à wiki do BEMUG MGA
+
+* [Check-list pré-evento organizadores](check-list-pre-evento-organizadores)
+
