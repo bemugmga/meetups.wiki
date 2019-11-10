@@ -1,5 +1,3 @@
-# Check-list pré-evento - [Organizadores]
-
 * Double check na presença dos palestrantes dois dias antes do evento;
 * Double check na reserva do local onde o meetup vai ocorrer ao menos dois dias antes do evento.
 * Procure uma palestra de back-up (é legar ter alguém da organização com uma talk disponível).
