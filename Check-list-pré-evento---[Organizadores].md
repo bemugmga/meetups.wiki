@@ -1,6 +1,6 @@
 * Double check na presença dos palestrantes dois dias antes do evento;
 * Double check na reserva do local onde o meetup vai ocorrer ao menos dois dias antes do evento.
-* Procure uma palestra de back-up (é legar ter alguém da organização com uma talk disponível).
+* Procure uma palestra de back-up (é legal ter alguém da organização com uma talk disponível).
 * Double check se o local vai disponibilizar comida no dia anterior (tenha em mãos a quantidade de confirmados no meetup.com).
 * Envie o [Check list pré-evento de Palestrante](Check-list-pré-evento-%5BPalestrantes%5D)
 * Verifique que recursos multimídia os palestrantes precisarão assim que fechar o C4P:
